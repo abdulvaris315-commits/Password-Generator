@@ -1,0 +1,6 @@
+{
+  "name": "GlassKey — Password Generator",
+  "description": "A tactile, glassmorphic password generator with Simple, Intermediate, Complex, and Comma-Separated batch modes powered by Web Crypto randomness and smart custom needs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
